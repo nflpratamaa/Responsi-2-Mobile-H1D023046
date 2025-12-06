@@ -1,0 +1,40 @@
+# Flutter/Dart
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+*.iml
+
+# Android
+*.apk
+*.ap_
+*.aab
+android/local.properties
+android/.gradle/
+android/gradle/
+
+# API CI4
+api_ci4_responsi/writable/logs/
+api_ci4_responsi/writable/cache/
+api_ci4_responsi/writable/debugbar/
+api_ci4_responsi/writable/session/
+api_ci4_responsi/vendor/
+api_ci4_responsi/.env
+
+# Folder kuliah lain (tidak relevan dengan responsi)
+.vscode/
+Belajar JS/
+Belajar Web Kelas Terbuka/
+Pemrograman Berorientasi Objek/
+Prak KB/
+Praktikum Alpro/
+Praktikum Strukdat/
+Rekap Alpro/
+Semester 1/
+Semester 2/
+Semester 3/
+Semester 4/
+ColorDetection.py
